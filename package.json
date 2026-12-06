@@ -60,7 +60,7 @@
         "url": "https://github.com/Dintero/Dintero.Discounts.Web.SDK/issues"
     },
     "devDependencies": {
-        "@biomejs/biome": "2.6.8",
+        "@biomejs/biome": "2.6.9",
         "happy-dom": "21.0.4",
         "tsdown": "0.23.7",
         "typescript": "7.0.2",
